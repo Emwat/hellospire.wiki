@@ -17,6 +17,7 @@ Create a `SonicChaoGardenStrings.json`
 
 ### Testing the event
 
+- Ensure that the `Enable custom events for all characters` is checked in the Hedgehog config.
 - Go start a run or use Run Resumer.
 - Go into Dev Console via <kbd>`</kbd>
 - Use the `chaossoda` command to get a Potion Belt and replace all potions with Chaos Soda.
