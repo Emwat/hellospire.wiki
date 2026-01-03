@@ -1,6 +1,7 @@
+### Creating the file
 Create a directory `TheHedgehog/localization/eng`
 
-Create a `SonicChaoGardenStrings.json` inside `TheHedgehog/localization/eng`
+Create a `SonicChaoGardenStrings.json`
 
 ```
 // inside TheHedgehog/localization/eng/SonicChaoGardenStrings.json
@@ -13,3 +14,11 @@ Create a `SonicChaoGardenStrings.json` inside `TheHedgehog/localization/eng`
   }
 }
 ```
+
+### Testing the event
+
+- Go start a run or use Run Resumer.
+- Go into Dev Console via <kbd>`</kbd>
+- Use the `chaossoda` command to get a Potion Belt and replace all potions with Chaos Soda.
+- Use the `chaog insert_your_character_name` command to ensure your character comes up
+- Type `event BlueHedgehog:ChaoGarden`
