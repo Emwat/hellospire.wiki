@@ -1,10 +1,12 @@
 ### Creating the file
-Create a directory `TheHedgehog/localization/eng`
+You do not need to compile Sonic for this project.
+
+Create a directory `YourCharacter/src/main/resources/TheHedgehog/localization/eng`
 
 Create a `SonicChaoGardenStrings.json`
 
 ```
-// inside TheHedgehog/localization/eng/SonicChaoGardenStrings.json
+// inside YourCharacter/src/main/resources/TheHedgehog/localization/eng/SonicChaoGardenStrings.json
 {
   "the character": {
       "DRINK": "Dialogue after someone chooses to give Chaos Soda to your character",
